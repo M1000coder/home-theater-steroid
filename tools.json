@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Screen width",
+  "unit": "cm",
+  "fields": [
+   {
+    "label": "Diagonal (in)",
+    "default": 65.0
+   },
+   {
+    "label": "Aspect factor",
+    "default": 0.87
+   }
+  ],
+  "expr": "a*2.54*b"
+ },
+ {
+  "name": "Viewing distance",
+  "unit": "m",
+  "fields": [
+   {
+    "label": "Screen width (m)",
+    "default": 1.44
+   },
+   {
+    "label": "Factor",
+    "default": 1.6
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Throw distance",
+  "unit": "m",
+  "fields": [
+   {
+    "label": "Screen width (m)",
+    "default": 1.44
+   },
+   {
+    "label": "Throw ratio",
+    "default": 1.4
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Speaker angle",
+  "unit": "degrees",
+  "fields": [
+   {
+    "label": "Half width (m)",
+    "default": 1.6
+   },
+   {
+    "label": "Distance (m)",
+    "default": 3.0
+   }
+  ],
+  "expr": "a/b*57.3"
+ },
+ {
+  "name": "Subwoofer crossover",
+  "unit": "Hz",
+  "fields": [
+   {
+    "label": "Speaker low (Hz)",
+    "default": 60.0
+   },
+   {
+    "label": "Margin (Hz)",
+    "default": 20.0
+   }
+  ],
+  "expr": "a+b"
+ },
+ {
+  "name": "Room volume",
+  "unit": "m3",
+  "fields": [
+   {
+    "label": "Length (m)",
+    "default": 5.0
+   },
+   {
+    "label": "Width (m)",
+    "default": 4.0
+   },
+   {
+    "label": "Height (m)",
+    "default": 2.6
+   }
+  ],
+  "expr": "a*b*c"
+ },
+ {
+  "name": "Projector brightness",
+  "unit": "lumens",
+  "fields": [
+   {
+    "label": "Screen area (m2)",
+    "default": 1.8
+   },
+   {
+    "label": "Target nits",
+    "default": 100.0
+   }
+  ],
+  "expr": "a*b*3.14"
+ },
+ {
+  "name": "Movie marathon time",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Films",
+    "default": 3.0
+   },
+   {
+    "label": "Minutes each",
+    "default": 115.0
+   }
+  ],
+  "expr": "a*b/60"
+ },
+ {
+  "name": "Popcorn for guests",
+  "unit": "g",
+  "fields": [
+   {
+    "label": "Guests",
+    "default": 6.0
+   },
+   {
+    "label": "Grams each",
+    "default": 60.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Setup cost per film",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Setup cost (\u20ac)",
+    "default": 2400.0
+   },
+   {
+    "label": "Films",
+    "default": 300.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Acoustic panels area",
+  "unit": "m2",
+  "fields": [
+   {
+    "label": "Wall area (m2)",
+    "default": 13.0
+   },
+   {
+    "label": "Coverage (%)",
+    "default": 25.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Streaming data",
+  "unit": "GB",
+  "fields": [
+   {
+    "label": "Bitrate (Mbps)",
+    "default": 15.0
+   },
+   {
+    "label": "Hours",
+    "default": 2.0
+   }
+  ],
+  "expr": "a*b*3600/8000"
+ }
+]
